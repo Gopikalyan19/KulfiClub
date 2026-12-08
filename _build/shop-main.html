@@ -1,0 +1,31 @@
+<main id="main">
+<section class="sp-hero" aria-labelledby="spT"><div class="wrap">
+ <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li><a href="shop.html" id="crShop">Shop</a></li><li id="crCur" aria-current="page" hidden></li></ol></nav>
+ <div class="sp-head">
+  <div><span class="k" id="spK">THE WHOLE SHOP</span><h1 class="disp" id="spT">Shop everything</h1><p id="spD">Every print, card, mug and notebook we make.</p></div>
+  <ul class="sp-cats" id="spCats" aria-label="Shop by category"></ul>
+ </div>
+</div></section>
+
+<section class="sec sp" id="shop" aria-label="Products"><div class="wrap sp-wrap">
+ <aside class="drawer left filters" id="filters" aria-label="Filters">
+  <div class="fh"><h2 class="serif">Filters</h2><button type="button" class="fclr" data-clear>Clear all</button><button type="button" class="ib fx" data-close aria-label="Close filters">✕</button></div>
+  <form id="ff" class="fbody">
+   <div class="fsearch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><label for="fq" class="sr">Search within results</label><input id="fq" type="search" placeholder="Search within results" autocomplete="off"></div>
+   <fieldset><legend>Category</legend><div id="fCat"></div></fieldset>
+   <fieldset><legend>Highlights</legend><div id="fFlag"></div></fieldset>
+   <fieldset><legend>Price</legend><p class="pval" id="pVal" aria-hidden="true"></p><label for="pMax" class="sr">Maximum price</label><input type="range" id="pMax" step="50"><div class="pends" aria-hidden="true"><span id="pLo"></span><span id="pHi"></span></div></fieldset>
+   <fieldset><legend>Rating</legend><div id="fRate"></div></fieldset>
+  </form>
+  <div class="ff-foot"><button type="button" class="btn alt" data-clear>Clear all</button><button type="button" class="btn" id="fdone">Show results</button></div>
+ </aside>
+ <div class="results">
+  <div class="rbar">
+   <button type="button" class="btn alt fbtn" id="fopen" aria-controls="filters"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg>Filters<span class="fn" id="fN" hidden></span></button>
+   <p class="count" id="count" aria-live="polite"></p>
+   <div class="sort"><label for="sort">Sort by</label><select id="sort"><option value="pop">Most popular</option><option value="new">Newest</option><option value="lo">Price: low to high</option><option value="hi">Price: high to low</option><option value="rate">Top rated</option></select></div>
+  </div>
+  <div class="active" id="active" role="group" aria-label="Active filters"></div>
+  <ul class="grid" id="grid"></ul>
+ </div>
+</div></section>

@@ -1,0 +1,63 @@
+<main id="main">
+<section class="pg-hero" style="--hb:#BFE3F2"><div class="wrap">
+ <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li aria-current="page">Help centre</li></ol></nav>
+ <div class="pg-head"><span class="k">HELP CENTRE</span><h1 class="disp">How can we help?</h1><p>Delivery, returns, tracking and everything in between.</p>
+  <div class="hp-search" role="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><label for="faqq" class="sr">Search the FAQs</label><input id="faqq" type="search" placeholder="Search: delivery, frames, gifts…" autocomplete="off" aria-describedby="faqCount"></div>
+  <p class="hp-count" id="faqCount" aria-live="polite"></p>
+ </div>
+</div></section>
+
+<section class="sec" style="padding-bottom:0"><div class="wrap">
+ <ul class="hp-tiles">
+  <li><a href="#delivery" style="--c:var(--butter)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11v11H2zM13 9h4.5L21 12.5V16h-8"/><circle cx="6.5" cy="18" r="2"/><circle cx="17.5" cy="18" r="2"/></svg><b>Delivery</b><span>Costs and timings</span></a></li>
+  <li><a href="#returns" style="--c:var(--pink)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.5-5.8M4 4v4h4"/></svg><b>Returns</b><span>30 days, zero drama</span></a></li>
+  <li><a href="#track" style="--c:var(--lilac)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><b>Track my order</b><span>Where's my parcel?</span></a></li>
+  <li><a href="#faq" style="--c:#D9D8EE"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6v.6M12 17h.01" stroke-linecap="round"/></svg><b>FAQs</b><span>Everything else</span></a></li>
+ </ul>
+</div></section>
+
+<section class="sec hp-sec" id="delivery"><div class="wrap hp-row">
+ <div class="hp-h"><p class="eb">Delivery</p><h2 class="serif">Delivery options</h2><p>Every order is packed by hand and shipped within 1–2 working days.</p></div>
+ <div class="hp-body">
+  <div class="tbl-wrap"><table class="hp-tbl"><caption class="sr">Delivery options and prices</caption>
+   <thead><tr><th scope="col">Service</th><th scope="col">Where</th><th scope="col">Arrives in</th><th scope="col">Cost</th></tr></thead>
+   <tbody>
+    <tr><th scope="row">Standard</th><td>Metro cities</td><td>2–4 working days</td><td><span data-gbp="79"></span>, free over <span data-gbp="999"></span></td></tr>
+    <tr><th scope="row">Standard</th><td>Rest of India</td><td>4–7 working days</td><td><span data-gbp="79"></span>, free over <span data-gbp="999"></span></td></tr>
+    <tr><th scope="row">Express</th><td>All of India</td><td>1–3 working days</td><td><span data-gbp="199"></span></td></tr>
+    <tr><th scope="row">Cash on delivery</th><td>All of India</td><td>Same as above</td><td>+ <span data-gbp="49"></span> handling fee</td></tr>
+   </tbody></table></div>
+  <p class="note">Orders placed after 1pm on a Saturday ship the following Monday. We deliver within India only for now.</p>
+ </div>
+</div></section>
+
+<section class="sec hp-sec" id="returns"><div class="wrap hp-row">
+ <div class="hp-h"><p class="eb">Returns</p><h2 class="serif">Changed your mind?</h2><p>Send unused items back within 30 days for a full refund.</p></div>
+ <div class="hp-body">
+  <ol class="hp-steps">
+   <li><b>Tell us</b><span>Email or call us with your order number and what you're sending back.</span></li>
+   <li><b>Pack it up</b><span>Pop it back in the original packaging if you can.</span></li>
+   <li><b>We pick it up</b><span>Our courier collects it for free. Refunds reach your UPI or bank account within 5–7 working days.</span></li>
+  </ol>
+  <p class="note">Opened cards and personalised items can't be returned unless they arrive damaged. If anything arrives damaged, send us a photo and we'll send a free replacement.</p>
+ </div>
+</div></section>
+
+<section class="sec hp-sec" id="track"><div class="wrap hp-row">
+ <div class="hp-h"><p class="eb">Tracking</p><h2 class="serif">Where's my parcel?</h2><p>Enter your order number and email to see where it's up to.</p></div>
+ <div class="hp-body">
+  <form class="hp-track" id="trf" novalidate>
+   <div class="fld"><label for="tro">Order number</label><input id="tro" required placeholder="KC-12345"></div>
+   <div class="fld"><label for="tre">Email address</label><input id="tre" type="email" autocomplete="email" required></div>
+   <button class="btn">Track order</button>
+   <p class="note" id="trs" role="status"></p>
+  </form>
+ </div>
+</div></section>
+
+<section class="sec hp-sec" id="faq"><div class="wrap hp-row">
+ <div class="hp-h"><p class="eb">FAQs</p><h2 class="serif">Questions, answered</h2><p>The things people ask us most.</p></div>
+ <div class="hp-body"><div id="faqList"></div><p class="hp-none" id="faqNone" hidden>No answers match that. <a href="contact.html">Ask us directly</a> and we'll get back to you.</p></div>
+</div></section>
+
+<section class="pg-cta"><div class="wrap"><h2 class="disp">Still stuck?</h2><a class="btn dark" href="contact.html">Get in touch</a></div></section>

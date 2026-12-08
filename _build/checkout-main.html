@@ -1,0 +1,119 @@
+<main id="main" class="ck">
+<h1 class="sr">Checkout</h1>
+<div class="wrap ck-top">
+ <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li><a href="shop.html">Shop</a></li><li aria-current="page">Checkout</li></ol></nav>
+ <p class="ck-demo"><b>Demo checkout</b> · nothing is charged or shipped</p>
+</div>
+
+<div class="wrap ck-wrap" id="co">
+ <div class="ck-main">
+  <ol class="ck-trail" id="ckTrail" aria-label="Checkout steps">
+   <li><button type="button" data-go="0"><span class="st" aria-hidden="true">1</span><span class="lb">You</span></button></li>
+   <li><button type="button" data-go="1"><span class="st" aria-hidden="true">2</span><span class="lb">Address</span></button></li>
+   <li><button type="button" data-go="2"><span class="st" aria-hidden="true">3</span><span class="lb">Delivery</span></button></li>
+   <li><button type="button" data-go="3"><span class="st" aria-hidden="true">4</span><span class="lb">Gift</span></button></li>
+   <li><button type="button" data-go="4"><span class="st" aria-hidden="true">5</span><span class="lb">Pay</span></button></li>
+  </ol>
+
+  <form id="cof" novalidate>
+   <!-- 1 · you -->
+   <section class="ck-step" data-step="0" aria-labelledby="s0h">
+    <p class="ck-eb">Step 1 of 5 · You</p>
+    <h2 id="s0h" class="disp" tabindex="-1">Hey, who's this?</h2>
+    <p class="ck-sub">Just the basics, so we can keep you posted about your parcel.</p>
+    <div class="ck-fields">
+     <div class="fr2">
+      <div class="fld"><label for="fn">First name</label><input id="fn" autocomplete="given-name" required aria-describedby="fn-e" data-empty="We'd love to know your name"><p class="fe" id="fn-e"></p></div>
+      <div class="fld"><label for="ln">Last name</label><input id="ln" autocomplete="family-name" required aria-describedby="ln-e" data-empty="Your last name, please"><p class="fe" id="ln-e"></p></div>
+     </div>
+     <div class="fld"><label for="em">Email address</label><input id="em" type="email" autocomplete="email" required aria-describedby="em-e" data-empty="We need this for your order confirmation" data-err="That doesn't look like an email address"><p class="fe" id="em-e"></p></div>
+     <div class="fld"><label for="ph">Mobile number <span>(the courier will call this)</span></label><div class="co-tel"><span aria-hidden="true">+91</span><input id="ph" type="tel" inputmode="numeric" autocomplete="tel-national" maxlength="10" pattern="[6-9][0-9]{9}" required aria-describedby="ph-e" placeholder="98765 43210" data-empty="The courier needs a number to call" data-err="Enter a 10-digit mobile number starting with 6, 7, 8 or 9"></div><p class="fe" id="ph-e"></p></div>
+     <label class="co-ck"><input type="checkbox" id="nl"><span class="bx" aria-hidden="true"></span>Send me new drops and secret offers (no spam, promise)</label>
+    </div>
+   </section>
+
+   <!-- 2 · address -->
+   <section class="ck-step" data-step="1" aria-labelledby="s1h" hidden>
+    <p class="ck-eb">Step 2 of 5 · Address</p>
+    <h2 id="s1h" class="disp" tabindex="-1">Where's it headed?</h2>
+    <p class="ck-sub">We deliver anywhere in India. Watch the shipping label fill in as you type.</p>
+    <div class="ck-fields">
+     <div class="fr2 ck-pinrow">
+      <div class="fld"><label for="pz">PIN code</label><input id="pz" inputmode="numeric" autocomplete="postal-code" maxlength="6" pattern="[1-9][0-9]{5}" required aria-describedby="pz-e pzI" placeholder="403001" data-empty="We need your PIN code" data-err="PIN codes have 6 digits"><p class="fe" id="pz-e"></p></div>
+      <p class="ck-pin" id="pzI" role="status">Start with your PIN code and we'll fill in the town and state for you.</p>
+     </div>
+     <div class="fld"><label for="a1">Flat, house no., building</label><input id="a1" autocomplete="address-line1" required aria-describedby="a1-e" data-empty="Which flat or house?"><p class="fe" id="a1-e"></p></div>
+     <div class="fld"><label for="a2">Area, street, sector</label><input id="a2" list="areaList" autocomplete="address-line2" required aria-describedby="a2-e" data-empty="Which area or street?"><p class="fe" id="a2-e"></p></div>
+     <div class="fld"><label for="lm">Landmark <span>(optional, but couriers love them)</span></label><input id="lm" placeholder="Near the blue church"></div>
+     <datalist id="areaList"></datalist>
+     <div class="fr2">
+      <div class="fld"><label for="tw">Town or city</label><input id="tw" autocomplete="address-level2" required aria-describedby="tw-e" data-empty="Which town or city?"><p class="fe" id="tw-e"></p></div>
+      <div class="fld"><label for="st">State</label><select id="st" autocomplete="address-level1" required aria-describedby="st-e" data-empty="Pick your state"><option value="">Choose…</option></select><p class="fe" id="st-e"></p></div>
+     </div>
+    </div>
+   </section>
+
+   <!-- 3 · delivery -->
+   <section class="ck-step" data-step="2" aria-labelledby="s2h" hidden>
+    <p class="ck-eb">Step 3 of 5 · Delivery</p>
+    <h2 id="s2h" class="disp" tabindex="-1">How fast do you need it?</h2>
+    <p class="ck-sub">Every parcel is wrapped by hand in our Goa studio, then handed to the courier.</p>
+    <fieldset class="ck-set"><legend class="sr">Delivery speed</legend><div class="ck-cards" id="coShip"></div></fieldset>
+   </section>
+
+   <!-- 4 · gift -->
+   <section class="ck-step" data-step="3" aria-labelledby="s3h" hidden>
+    <p class="ck-eb">Step 4 of 5 · Gift</p>
+    <h2 id="s3h" class="disp" tabindex="-1">Is it a gift?</h2>
+    <p class="ck-sub">If it is, we'll leave the prices out and tuck in a note from you.</p>
+    <fieldset class="ck-set"><legend class="sr">Who is this order for?</legend><div class="ck-cards">
+     <label class="ck-card" style="--c:var(--butter)"><input type="radio" name="gift" value="no" checked><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M8 14a5 5 0 0 0 8 0M9 9.5h.01M15 9.5h.01" stroke-width="2.4"/></svg></span><b class="disp">It's for me</b><small>Treat yourself. You've earned it.</small><span class="pick" aria-hidden="true">✓ Picked</span></label>
+     <label class="ck-card" style="--c:var(--pink)"><input type="radio" name="gift" value="yes"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M4 10h16v10H4zM3 7h18v3H3zM12 7v13"/><path d="M12 7C10 3 6 4 7.5 6.5 8.3 7.6 12 7 12 7zm0 0c2-4 6-3 4.5-.5C15.7 7.6 12 7 12 7z"/></svg></span><b class="disp">It's a gift</b><small>No prices inside, plus a note card.</small><span class="pick" aria-hidden="true">✓ Picked</span></label>
+    </div></fieldset>
+    <div class="ck-gift" id="giftW" hidden>
+     <div>
+      <fieldset class="ck-sw"><legend>Pick a note card</legend>
+       <label style="--c:var(--pink)"><input type="radio" name="gc" value="#F2B4BD" checked><span aria-hidden="true"></span><b class="sr">Pink</b></label>
+       <label style="--c:var(--butter)"><input type="radio" name="gc" value="#F2E2B8"><span aria-hidden="true"></span><b class="sr">Butter yellow</b></label>
+       <label style="--c:#BFE3F2"><input type="radio" name="gc" value="#BFE3F2"><span aria-hidden="true"></span><b class="sr">Sky blue</b></label>
+       <label style="--c:#D9D8EE"><input type="radio" name="gc" value="#D9D8EE"><span aria-hidden="true"></span><b class="sr">Lavender</b></label>
+      </fieldset>
+      <div class="fld"><label for="gm">Your message</label><textarea id="gm" maxlength="200" rows="4" placeholder="Happy birthday, you legend!" aria-describedby="gmN"></textarea><p class="ck-count" id="gmN">0 / 200</p></div>
+     </div>
+     <div class="ck-note" id="ckNote" aria-hidden="true"><p id="ckNoteT">Your message will appear here</p><span>with love, via Kulfi Club</span></div>
+    </div>
+   </section>
+
+   <!-- 5 · pay -->
+   <section class="ck-step" data-step="4" aria-labelledby="s4h" hidden>
+    <p class="ck-eb">Step 5 of 5 · Pay</p>
+    <h2 id="s4h" class="disp" tabindex="-1">How do you want to pay?</h2>
+    <p class="ck-sub">No cards, no gateways. Pick whatever's easiest for you.</p>
+    <fieldset class="ck-set"><legend class="sr">Payment method</legend><div class="ck-tks">
+     <label class="ck-tk" style="--c:var(--olive)"><input type="radio" name="pay" value="cod" checked><span class="stub"><b class="disp">COD</b></span><span class="tb"><b>Cash on delivery</b><small>Pay the courier in cash or by UPI at your door.</small></span><span class="fee" id="codFee"></span></label>
+     <label class="ck-tk" style="--c:#BFE3F2"><input type="radio" name="pay" value="upi"><span class="stub"><b class="disp">UPI</b></span><span class="tb"><b>UPI</b><small>Pay from any UPI app after you order. We'll show you our UPI ID.</small></span><span class="fee">Free</span></label>
+     <label class="ck-tk" style="--c:var(--butter)"><input type="radio" name="pay" value="bank"><span class="stub"><b class="disp">NEFT</b></span><span class="tb"><b>Bank transfer</b><small>NEFT or IMPS. Your parcel ships once the money lands.</small></span><span class="fee">Free</span></label>
+    </div></fieldset>
+    <p class="ck-terms">All prices include GST. By placing your order, you agree to our <a href="policies.html#terms">terms of sale</a>.</p>
+   </section>
+
+   <div class="ck-nav"><button type="button" class="ck-back" id="ckBack" hidden><span aria-hidden="true">←</span> Back</button><button class="btn dark ck-next" id="ckNext">Continue</button></div>
+  </form>
+ </div>
+
+ <aside class="ck-side" aria-label="Your parcel">
+  <details class="ck-peek" id="ckPeek" open>
+   <summary><span>Your parcel</span><b id="ckPeekT"></b></summary>
+   <div class="ck-label" id="ckLabel" aria-hidden="true"></div>
+   <div class="ck-rcw"><div class="ck-receipt" id="coSum"></div></div>
+  </details>
+ </aside>
+</div>
+
+<section class="wrap co-done" id="coDone" hidden></section>
+<div class="scal-u" style="--c:var(--lilac);background-color:var(--cream)" aria-hidden="true"></div>
+
+<div class="seal" id="seal" hidden>
+ <div class="sb" aria-hidden="true"><span class="fl l"></span><span class="fl r"></span><span class="bx"></span><span class="tape"></span><span class="sk">Sealed with love</span></div>
+ <p class="disp" role="status">Sealing your parcel…</p>
+</div>
